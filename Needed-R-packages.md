@@ -1,0 +1,5 @@
+The following R packages are needed for running module-B scripts:
+
+pbapply, zoo, ggplot2, reshape, magrittr, plyr, dplyr, stringr, readxl, XLConnect, gridExtra
+
+The above list might not be complete but will be updated if any package is missing. 
