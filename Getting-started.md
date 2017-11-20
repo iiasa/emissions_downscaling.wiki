@@ -12,4 +12,4 @@ The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOB
 
 The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`.
 
-The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desire, use `gridding` as the `gridding_flag` value. Otherwise, any value but `grdding` will not allow gridding moudle to run. 
+The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desire, use `gridding` as the `gridding_flag` value. Otherwise, any value but `gridding` will not allow gridding moudle to run. 
