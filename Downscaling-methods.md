@@ -4,7 +4,7 @@ Under construction...
 
 ## IPAT downscaling method for energy related sectors 
 
-The IPAT downscaling method is based on the convergence method proposed by *van Vuurren et al.(2007)*. The method first calculated emission intensity for base year and convergence year using emission level(E) and GDP as follow: 
+The IPAT downscaling method is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculated emission intensity for base year and convergence year using emission level(E) and GDP as follow: 
 
 ![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})(1)
 
