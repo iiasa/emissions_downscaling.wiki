@@ -40,7 +40,7 @@ Finally the country emission level can be calculated as:
 
 ![](https://latex.codecogs.com/gif.latex?E_{C,t}&space;=&space;E^*_{C,t}&space;&plus;&space;E^*_{C,t}Diff_{R}E_{\_shC,t}) (7)
 
-Note for CO2 only, in order to deal with possible negative emissions in convergence year, the equation (2) becomes: 
+Note for CO2 only, in order to handle possible negative emissions in convergence year, the equation (2) becomes: 
 
 ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) (2)
 
