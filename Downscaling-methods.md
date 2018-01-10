@@ -1,6 +1,6 @@
 ## Linear downscaling method for agriculture related sectors 
 
-Under construction...
+The linear downscaling method is used for agricultur related scetors. These sectors are: Agricultural Waste Burning, Agriculture, Forest Burning, Grassland Burning, Peat Burning. By linear downscaling it means the dreakdowns between country level emissions and the region it belongs to are calculated using reference emissions so the regional emissions can be downscaled to using country level breakdowns, then the breakdowns stay consitent and are applied to future years for future emissions downscaling. 
 
 ## IPAT downscaling method for energy related sectors 
 
