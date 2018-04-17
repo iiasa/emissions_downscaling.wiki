@@ -1,15 +1,18 @@
-The downscalling and gridding module can be started using launchpad script `launch_downscaling_gridding.R` stored in `./exe/launchpad` folder. 
+The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `./exe/launchpad` folder. 
 
-The launchpad script contains environment settings for each downcsalling/gridding run and will source downscalling scripts and gridding scripts in correct order to produce desired outputs. 
+Make sure to place the IAM emissions data in the input/IAM_emissions/ directory, and the CEDS historical emissions in input/reference_emissions/CEDS_CMIP6_to_2015.
 
-The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run:
+The launchpad script contains environment settings for each downcsaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
+
+The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run (note that the script's working directory is emissions_downscaling/input/):
 
 ```
-Rscript <launch_downscaling_gridding.R> <model_name> <harmonization_type> <absolute_path_to_input_xlsx_file> <absolute_path_to_the_downscalling_output_directory> <absolute_path_to_the_gridding_output_directory> <gridding_flag> --nosave --no-restore
+Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> --nosave --no-restore
 ```
 
-The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  
-
-The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`.
-
-The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desire, use `gridding` as the `gridding_flag` value. Otherwise, any value but `gridding` will not allow gridding moudle to run. 
+	*The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  New model names must be added to input/mappings/master_config.csv 
+	*The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure data of the type specified here is actually supplied to the routine. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
+	*Specify your desired input file. 
+	*module-B/ contains downscaling output. 
+	*module-C/ contains gridding output. 
+	*The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desired, use `gridding` as the `gridding_flag` value. You can leave this parameter empty or use any other value if you do not wish to produce gridded output. Note that production of gridded output requires more memory and time than downscaling. 
