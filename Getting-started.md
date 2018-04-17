@@ -12,7 +12,7 @@ Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emis
 
 The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  New model names must be added to input/mappings/master_config.csv 
 
-*The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure data of the type specified here is actually supplied to the routine. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
+* The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure data of the type specified here is actually supplied to the routine. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
 
 *Specify your desired input file. 
 
