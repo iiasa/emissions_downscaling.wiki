@@ -10,19 +10,25 @@ The IPAT downscaling method is based on the convergence method proposed by [*van
 
 _(See "Adjustments to base year emissions intensities")_
 
+
+
 Then, calculate the emissions intensity growth rate: 
 
 ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)}) (2)
 
-Then use the emissions intensity growth rate to calculate Preliminary Emission Intensity in time step t:
+and use the emissions intensity growth rate to calculate Preliminary Emission Intensity in time step t:
 
 ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) (3)
 
 _(See "Carbon Dioxide" for modifications to Eqn's 2 & 3)_
 
+
+
 Preliminary Emissions (E) is given by
 
 ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) (4)
+
+
 
 At this point in the calculation, we can find the difference between the IAM regional emissions and our preliminary calculated regional emissions: 
 
@@ -32,6 +38,8 @@ which becomes:
 
 ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) (5)
 
+
+
 The share of this difference attributed to each country is given by the following proportion:
 
 ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{pcC,t}POP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{pcC,t}POP_{C,t}EI^*_{C,t}})
@@ -40,9 +48,13 @@ Which becomes:
 
 ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) (6)
 
+
+
 Finally the country emission level can be calculated as: 
 
 ![](https://latex.codecogs.com/gif.latex?E_{C,t}&space;=&space;E^*_{C,t}&space;&plus;&space;E^*_{C,t}Diff_{R}E_{\_shC,t}) (7)
+
+
 
 ### Adjustments to Base Year Emissions Intensities
 
