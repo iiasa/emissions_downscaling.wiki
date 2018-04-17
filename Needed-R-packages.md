@@ -1,5 +1,13 @@
 The following R packages are needed for running module-B scripts:
 
-zoo, ggplot2, reshape, magrittr, plyr, dplyr, stringr, readxl, XLConnect, gridExtra, readxl, tools, tidyr,XML, ncdf4, geosphere, sp, raster, digest 
+libs <- c( "ggplot2", "lubridate", "scales", "magrittr", "pbapply", "plyr", "dplyr", "reshape", "stringr", "XML", "readxl", 'zoo', 'tools', 'tidyr', 'digest', 'netcdf4', 'sp', "geosphere" )
 
-The above list might not be complete but will be updated if any package is missing. 
+Run this code to see what packages you need to install
+```
+libs.installed <-  lapply(.libPaths(), function(lib) {
+  pkgs <- dir(lib)
+  libs[libs %in% pkgs]
+}) %>% unlist()
+
+libs[! libs %in% libs.installed]
+```
