@@ -14,10 +14,10 @@ The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOB
 
 * The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure data of the type specified here is actually supplied to the routine. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
 
-*Specify your desired input file. 
+* Specify your desired input file. 
 
-*module-B/ contains downscaling output. 
+* module-B/ contains downscaling output. 
 
-*module-C/ contains gridding output. 
+* module-C/ contains gridding output. 
 
-*The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desired, use `gridding` as the `gridding_flag` value. You can leave this parameter empty or use any other value if you do not wish to produce gridded output. Note that production of gridded output requires more memory and time than downscaling. 
+* The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desired, use `gridding` as the `gridding_flag` value. You can leave this parameter empty or use any other value if you do not wish to produce gridded output. Note that production of gridded output requires more memory and time than downscaling. 
