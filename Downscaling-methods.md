@@ -4,25 +4,27 @@ The linear downscaling method is used for land/agriculture related sectors. Thes
 
 ## IPAT downscaling method for energy related sectors 
 
-The IPAT downscaling method is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculated emission intensity for base year and convergence year using emission level(E) and GDP as follow: 
+The IPAT downscaling method is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculates emissions intensity in the base and convergence years using emissions (E) and GDP as follows: 
 
-![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})(1) 
+![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})   (1) 
 
 _(See "Adjustments to base year emissions intensities")_
 
-Then calculate emission intensity growth rate: 
+Then, calculate the emissions intensity growth rate: 
 
 ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)}) (2)
 
-Then use the emission intensity growth rate to calculate Preliminary Emission Intensity for year ![](https://latex.codecogs.com/gif.latex?t): 
+Then use the emissions intensity growth rate to calculate Preliminary Emission Intensity in time step t:
 
 ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) (3)
 
-So preliminary emission level(E) can be calculated as:
+_(See "Carbon Dioxide" for modifications to Eqn's 2 & 3)_
+
+Preliminary Emissions (E) is given by
 
 ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) (4)
 
-Then the method calculate the difference between the regional emissions values and the sum of country emissions as: 
+At this point in the calculation, we can find the difference between the IAM regional emissions and our preliminary calculated regional emissions: 
 
 ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;EI_{R,t}GDP_{R,t}&space;-&space;\sum_{C}EI^*_{C,t}GDP_{C,t})
 
@@ -30,7 +32,7 @@ which becomes:
 
 ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) (5)
 
-So the difference share for each country can be calculated as: 
+The share of this difference attributed to each country is given by the following proportion:
 
 ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{pcC,t}POP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{pcC,t}POP_{C,t}EI^*_{C,t}})
 
@@ -46,18 +48,17 @@ Finally the country emission level can be calculated as:
 
 This calculation produces non-zero emissions trajectories only for sectors whose base year emissions are non-zero (See Eq. 1). In order to produce non-zero emissions trajectories for sectors whose base year emissions are zero, we make adjustments to those sectors' calculated Emissions Intensities. 
 
-First, this adjustment isn't applied to industrial sectors. This is to reflect the low likelihood of industrial development in many small island nations 
+First, this adjustment isn't applied to industrial sectors. This is to reflect the low likelihood of industrial development in many small island nations.
 
 Second, the adjustment is calculated from the set of countries' emissions for the same sector in the same IAM region. This means we cannot make an adjustment to countries whose regional emissions is also zero. 
 
 We make adjustments to the country sectors that (1) don't fall into these two categories and (2) have zero-valued base year emissions. The adjusted values are calculated from country sectors that (1) don't fall into these two categories and (2) have non-zero-valued base year emissions. 
 
 The adjusted values for zero-valued base year emissions intensities come from the following equation:
-![](http://bit.ly/2vmTMmD)
+
+![](http://www.sciweavers.org/upload/Tex2Img_1523978640/eqn.png)
 
 ### Carbon Dioxide*
-
-
 
 *_Note that this form is also used for any sector/emissions where values are <= zero in the convergence year_
 
