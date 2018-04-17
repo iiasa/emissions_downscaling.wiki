@@ -8,6 +8,3 @@ libs.installed <-  lapply(.libPaths(), function(lib) {
   pkgs <- dir(lib)
   libs[libs %in% pkgs]
 }) %>% unlist()
-
-libs[! libs %in% libs.installed]
-```
