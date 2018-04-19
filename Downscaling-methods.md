@@ -14,11 +14,11 @@ _(See "Adjustments to base year emissions intensities")_
 
 Then, calculate the emissions intensity growth rate: 
 
-![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)}) (2)
+(2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
 and use the emissions intensity growth rate to calculate Preliminary Emission Intensity in time step t:
 
-![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) (3)
+(3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
 _(See "Carbon Dioxide" for modifications to Eqn's 2 & 3)_
 
@@ -26,7 +26,7 @@ _(See "Carbon Dioxide" for modifications to Eqn's 2 & 3)_
 
 Preliminary Emissions (E) is given by
 
-![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) (4)
+(4) ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) 
 
 
 
@@ -36,7 +36,7 @@ At this point in the calculation, we can find the difference between the IAM reg
 
 which becomes: 
 
-![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) (5)
+(5) ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) 
 
 
 
@@ -46,13 +46,13 @@ The share of this difference attributed to each country is given by the followin
 
 Which becomes:
 
-![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) (6)
+(6) ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) 
 
 
 
 Finally the country emission level can be calculated as: 
 
-![](https://latex.codecogs.com/gif.latex?E_{C,t}&space;=&space;E^*_{C,t}&space;&plus;&space;E^*_{C,t}Diff_{R}E_{\_shC,t}) (7)
+(7) ![](https://latex.codecogs.com/gif.latex?E_{C,t}&space;=&space;E^*_{C,t}&space;&plus;&space;E^*_{C,t}Diff_{R}E_{\_shC,t}) 
 
 
 
@@ -76,10 +76,10 @@ The adjusted values for zero-valued base year emissions intensities come from th
 
 For CO2, in order to handle possible negative emissions in convergence year, equation (2) becomes: 
 
-![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) (2a)
+(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
 
 And equation (3) becomes: 
 
-![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) (3a)
+(3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
  
