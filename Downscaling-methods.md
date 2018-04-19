@@ -32,21 +32,21 @@ Preliminary Emissions (E) is given by
 
 At this point in the calculation, we can find the difference between the IAM regional emissions and our preliminary calculated regional emissions: 
 
-![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;EI_{R,t}GDP_{R,t}&space;-&space;\sum_{C}EI^*_{C,t}GDP_{C,t})
+(5) ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;EI_{R,t}GDP_{R,t}&space;-&space;\sum_{C}EI^*_{C,t}GDP_{C,t})
 
 which becomes: 
 
-(5) ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) 
+![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) 
 
 
 
 The share of this difference attributed to each country is given by the following proportion:
 
-![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{pcC,t}POP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{pcC,t}POP_{C,t}EI^*_{C,t}})
+(6) ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{pcC,t}POP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{pcC,t}POP_{C,t}EI^*_{C,t}})
 
 Which becomes:
 
-(6) ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) 
+![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) 
 
 
 
