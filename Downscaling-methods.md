@@ -56,15 +56,13 @@ Finally the country emission level can be calculated as:
 
 
 
-### Adjustments to Base Year Emissions Intensities
+### Adjustments to Zero Base Year Emissions Intensities
 
-This calculation produces non-zero emissions trajectories only for sectors whose base year emissions are non-zero (See Eq. 1). In order to produce non-zero emissions trajectories for sectors whose base year emissions are zero, we make adjustments to those sectors' calculated Emissions Intensities. 
+This calculation produces non-zero emissions trajectories only for countries whose base year emissions are non-zero (See Eq. 1). In order to produce non-zero emissions trajectories for countries whose base year emissions are zero, we make adjustments to those countries' calculated Emissions Intensities. 
 
-First, this adjustment isn't applied to industrial sectors. This is to reflect the low likelihood of industrial development in many small island nations.
+We make adjustments to countries that have zero-valued base year emissions and have non-zero regional emissions. After adjusting these base year country-level emissions intensity values, the calculation proceeds as normal.
 
-Second, the adjustment is calculated from the set of countries' emissions for the same sector in the same IAM region. This means we cannot make an adjustment to countries whose regional emissions is also zero. 
-
-We make adjustments to the country sectors that (1) don't fall into these two categories and (2) have zero-valued base year emissions. The adjusted values are calculated from country sectors that (1) don't fall into these two categories and (2) have non-zero-valued base year emissions. 
+Adjusted emissions intensity values are calculated as 1/3 the minimum value among the other countries in the same IAM region. This means we cannot make any adjustments to countries whose regional emissions is zero. We also don't adjust emissions intensities for industrial sectors in order to reflect the low likelihood of industrial development in small island nations.
 
 The adjusted values for zero-valued base year emissions intensities come from the following equation:
 
