@@ -84,7 +84,7 @@ And equation (3) becomes:
 
 ### Modeling Decreasing Emissions
 
-When emissions at the end of the modeling period have fallen below base year emissions, the emissions intensity growth rate is a negative number if one growth rate is calculated for the entire modeling period. If this negative growth rate is used in downscaling near-term emissions values, our methodology doesn't capture mid-century increases in emissions. Therefore, calculating and applying emissions intensity growth rates depends on whether emissions reach their peak value before the end of the modeling period (2100). 
+When emissions at the end of the modeling period have fallen below base year emissions, the emissions intensity growth rate is a negative number, if one growth rate is calculated for the entire modeling period. Using a negative growth rate in downscaling emissions would fail  to capture any mid-century increases in emissions. Therefore, calculating and applying emissions intensity growth rates depends on whether emissions reach their peak value before the end of the modeling period. 
 
 If emissions increase or decrease monotonically through 2100, we use a single growth rate in downscaling the modeling period, where the convergence year is indicated for SSP in input/mappings/convergence_year_mappings.csv. 
 
