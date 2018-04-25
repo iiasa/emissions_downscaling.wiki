@@ -58,7 +58,7 @@ Finally the country emission level can be calculated as:
 
 ### Adjustments to Zero Base Year Emissions Intensities
 
-This calculation produces non-zero emissions trajectories only for countries whose base year emissions are non-zero (See Eq. 1). In order to produce non-zero emissions trajectories for countries whose base year emissions are zero, we make adjustments to those countries' calculated Emissions Intensities. 
+In order to produce non-zero emissions trajectories for countries whose base year emissions are zero, we make adjustments to those countries' calculated Emissions Intensities. Without this adjustment, countries with zero emissions in the base year would have zero-valued downscaled emissions for the entire modeling period (See equations 1 & 2). 
 
 We make adjustments to countries that have zero-valued base year emissions and have non-zero regional emissions. After adjusting these base year country-level emissions intensity values, the calculation proceeds as normal.
 
