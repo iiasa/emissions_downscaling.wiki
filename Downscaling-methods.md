@@ -90,6 +90,6 @@ If emissions increase or decrease monotonically through 2100, we use a single gr
 
 If emissions reach some peak value then decrease before 2100, we use two growth rates. The first one is positive and applied up until the year of the peak. This growth rate is calculated using the original base year and a convergence year displaced from the peak year by the value indicated in input/mappings/convergence_year_mappings.csv. The convergence year EI-value used is the EI for the peak year. The second growth rate is negative and applies from the peak year until the end of the modeling period. This growth rate is calculated using the peak year as base year and the convergence year indicated for SSP in input/mappings/convergence_year_mappings.csv. 
 
-Countries with zero-valued base year emissions that are unaffected by the adjustments outlined in "Adjustements to Zero Base Year Emissions" have a growth rate of zero. 
+Countries with zero-valued base year emissions that are unaffected by the adjustments outlined in "Adjustments to Zero Base Year Emissions" have a growth rate of zero. 
 
 Countries in a region whose IAM emissions are a constant non-zero value over the modeling period have their emissions intensity growth rate set to zero in order to maintain the constant emissions output of the IAM. 
