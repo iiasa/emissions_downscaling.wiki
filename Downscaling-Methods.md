@@ -8,7 +8,7 @@ The IPAT downscaling method is based on the convergence method proposed by [*van
 
  (1) ![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})  
 
-See _Convergence Year Extrapolation_ for how we calculate E & GDP in the convergence year.
+See [Convergence Year Extrapolation](https://github.com/iiasa/emissions_downscaling/wiki/Convergence-Year-Extrapolation) for how we calculate E & GDP in the convergence year.
 
 Also see below [Adjustments to Zero Base Year Emissions Intensities](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#adjustments-to-zero-base-year-emissions-intensities).
 
@@ -20,7 +20,7 @@ In case II, in order to handle negative emissions (CO2 only) or zero emissions i
 
 (2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
 
-See _Modeling Decreasing Emissions_ for how we capture mid-century increases in emissions. 
+See [Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#modeling-decreasing-emissions) for how we capture mid-century increases in emissions.
 
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
@@ -34,7 +34,6 @@ For case II, we use the following equation:
 Next we convert preliminary emissions intensities to preliminary emissions:
 
 (4) ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) 
-
 
 
 At this point in the calculation, we can find the difference between the IAM regional emissions and our preliminary calculated regional emissions: 
@@ -54,7 +53,6 @@ The share of this difference attributed to each country is given by the followin
 Which becomes:
 
 ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) 
-
 
 
 Finally the country emission level can be calculated as: 
