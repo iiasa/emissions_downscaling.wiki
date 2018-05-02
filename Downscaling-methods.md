@@ -66,7 +66,7 @@ Adjusted emissions intensity values are calculated as 1/3 the minimum value amon
 
 The adjusted values for zero-valued base year emissions intensities come from the following equation:
 
-![](http://www.sciweavers.org/upload/Tex2Img_1523978640/eqn.png)
+![](http://mathurl.com/y86nrp73.png)
 
 ### Carbon Dioxide*
 
