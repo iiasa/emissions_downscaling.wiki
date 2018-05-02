@@ -8,10 +8,9 @@ The IPAT downscaling method is based on the convergence method proposed by [*van
 
  (1) ![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})  
 
-See _Convergence Year Extrapolation_ for how we calculate E & GDP in the convergence year. 
+See _Convergence Year Extrapolation_ for how we calculate E & GDP in the convergence year.
 
-Also see _Adjustments to Zero Base Year Emissions Intensities_ below.
-
+Also see below [Adjustments to Zero Base Year Emissions Intensities](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#adjustments-to-zero-base-year-emissions-intensities).
 
 Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year (case I), we use the following equation:
 
