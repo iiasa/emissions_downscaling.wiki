@@ -32,9 +32,7 @@ For case II, we use the following equation:
 (3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
 
-_(See "Modeling Decreasing Emissions")_
-
-Preliminary Emissions (E) is given by
+Next we convert preliminary emissions intensities to preliminary emissions:
 
 (4) ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) 
 
