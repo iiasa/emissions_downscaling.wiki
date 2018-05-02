@@ -21,6 +21,8 @@ In case II, in order to handle negative emissions (CO2 only) or zero emissions i
 
 (2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
 
+See _Modeling Decreasing Emissions_ for how we capture mid-century increases in emissions. 
+
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
