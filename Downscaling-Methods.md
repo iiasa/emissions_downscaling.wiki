@@ -13,15 +13,22 @@ See _Convergence Year Extrapolation_ for how we calculate E & GDP in the converg
 Also see _Adjustments to Zero Base Year Emissions Intensities_ below.
 
 
-Then, calculate the emissions intensity growth rate. For countries with E_{CY} > 0, we use the following equation:
+Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year (case I), we use the following equation:
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-and use the emissions intensity growth rate to calculate Preliminary Emission Intensity in time step t:
+In case II, in order to handle negative emissions (CO2 only) or zero emissions in the convergence year, we use the following equation: 
+
+(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
+
+For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
-_(See "Carbon Dioxide" for modifications to Eqn's 2 & 3)_
+For case II, we use the following equation: 
+
+(3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
+
 
 _(See "Modeling Decreasing Emissions")_
 
@@ -68,18 +75,6 @@ Adjusted emissions intensity values are calculated as 1/3 the minimum value amon
 The adjusted values for zero-valued base year emissions intensities come from the following equation:
 
 ![](http://mathurl.com/y86nrp73.png)
-
-### Carbon Dioxide*
-
-*_Note that this form is also used for any sector/emissions where values are <= zero in the convergence year_
-
-For CO2, in order to handle possible negative emissions in convergence year, equation (2) becomes: 
-
-(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
-
-And equation (3) becomes: 
-
-(3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
 ### Modeling Decreasing Emissions
 
