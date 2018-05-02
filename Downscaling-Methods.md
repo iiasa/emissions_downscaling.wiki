@@ -16,7 +16,7 @@ Then, calculate the emissions intensity growth rate. For countries with E>0 in t
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-In case II, in order to handle negative emissions (CO2 only) or zero emissions in the convergence year, we use the following equation: 
+In case II, in order to handle convergence year emissions that are negative (CO2 only) or zero, we use the following equation: 
 
 (2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
 
@@ -78,18 +78,17 @@ The adjusted values for zero-valued base year emissions intensities come from th
 When emissions at the end of the modeling period have fallen below base year emissions, the emissions intensity growth rate is a negative number, if one growth rate is calculated for the entire modeling period. Using a negative growth rate in downscaling emissions would fail  to capture any mid-century increases in emissions. Therefore, calculating and applying emissions intensity growth rates depends on whether emissions reach their peak value before the end of the modeling period. 
 
 If emissions increase or decrease monotonically through 2100, we use a single growth rate in downscaling the modeling period, where the convergence year is indicated for SSP in _input/mappings/convergence_year_mappings.csv_. The parameters used in this calculation are given by : 
-![](http://mathurl.com/ycssfjsy.png) 
 
-where f() is either equation 2 or 2a.
+![](http://mathurl.com/ycssfjsy.png) where f() is either equation 2 or 2a.
 
 If emissions reach some peak value then decrease before 2100, we use two growth rates. 
 
 The first one is positive and applied up until the year of the peak. This growth rate is calculated using the following parameters:
-![](http://mathurl.com/ycfd5zqa)
 
-where PY is the peak year and d = 2100 - CY.
+![](http://mathurl.com/ycfd5zqa.png) where PY is the peak year and d = 2100 - CY.
 
 The second growth rate is negative and applies from the peak year until the end of the modeling period. This growth rate is calculated using the following parameters:
+
 ![](http://mathurl.com/ycf5ssya.png)
 
 Countries with zero-valued base year emissions that are unaffected by the adjustments outlined in [Adjustments to Zero Base Year Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#adjustments-to-zero-base-year-emissions-intensities) have a growth rate of zero. 
