@@ -79,7 +79,7 @@ When emissions at the end of the modeling period have fallen below base year emi
 
 If emissions increase or decrease monotonically through 2100, we use a single growth rate in downscaling the modeling period, where the convergence year is indicated for SSP in _input/mappings/convergence_year_mappings.csv_. The parameters used in this calculation are given by : 
 
-![](http://mathurl.com/ycssfjsy.png) where f() is either equation 2 or 2a.
+![](http://mathurl.com/ycssfjsy.png) where f() is either equation 2 or 2a, depending on convergence year emissions.
 
 If emissions reach some peak value then decrease before 2100, we use two growth rates. 
 
