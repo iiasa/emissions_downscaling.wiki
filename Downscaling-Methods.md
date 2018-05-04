@@ -83,11 +83,11 @@ If emissions increase or decrease monotonically through 2100, we use a single gr
 
 If emissions reach some peak value then decrease before 2100, we use two growth rates. 
 
-The first one is positive and applied up until the year of the peak. This growth rate is calculated using the following parameters:
+The first one applies until the peak year. This growth rate is calculated using the following parameters:
 
 ![](http://mathurl.com/ycfd5zqa.png) where PY is the peak year and d = 2100 - CY.
 
-The second growth rate is negative and applies from the peak year until the end of the modeling period. This growth rate is calculated using the following parameters:
+The second growth rate applies from the peak year until the end of the modeling period. This growth rate is calculated using the following parameters:
 
 ![](http://mathurl.com/ycf5ssya.png)
 
