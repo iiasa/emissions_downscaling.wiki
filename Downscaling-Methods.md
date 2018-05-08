@@ -12,13 +12,11 @@ See [Convergence Year Extrapolation](https://github.com/iiasa/emissions_downscal
 
 Also see below [Adjustments to Zero Base Year Emissions Intensities](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#adjustments-to-zero-base-year-emissions-intensities).
 
-Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year (case I), we use the following equation:
+Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year, we use the following equation:
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-In case II, in order to handle convergence year emissions that are negative (CO2 only) or zero, we use the following equation: 
-
-(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
+[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#modeling-co2-emissions) details modifications to equations 2.  
 
 See [Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#modeling-decreasing-emissions) for how we capture mid-century increases in emissions.
 
@@ -26,10 +24,7 @@ For each time-step, we use the emissions intensity growth rate to calculate the 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
-For case II, we use the following equation: 
-
-(3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
-
+[Modeling CO2 Emissions]() details modifications to equations 3.  
 
 Next we convert preliminary emissions intensities to preliminary emissions:
 
@@ -72,6 +67,17 @@ Adjusted emissions intensity values are calculated as 1/3 the minimum value amon
 The adjusted values for zero-valued base year emissions intensities come from the following equation:
 
 ![](http://mathurl.com/y86nrp73.png)
+
+### Modeling CO2 Emissions 
+_*this also applies to any emissions that are zero or negative in the convergence year*
+
+Equation 2 becomes
+
+(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
+
+Equation 3 becomes
+
+(3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
 ### Modeling Decreasing Emissions
 
