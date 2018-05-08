@@ -16,15 +16,15 @@ Then, calculate the emissions intensity growth rate. For countries with E>0 in t
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#modeling-co2-emissions) details modifications to equations 2.  
+[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 2.  
 
-See [Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#modeling-decreasing-emissions) for how we capture mid-century increases in emissions.
+See [Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-decreasing-emissions) for how we capture mid-century increases in emissions.
 
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
-[Modeling CO2 Emissions]() details modifications to equations 3.  
+[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 3.  
 
 Next we convert preliminary emissions intensities to preliminary emissions:
 
