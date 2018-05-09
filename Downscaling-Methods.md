@@ -69,7 +69,7 @@ The adjusted values for zero-valued base year emissions intensities come from th
 ![](http://mathurl.com/y86nrp73.png)
 
 ### Modeling CO2 Emissions 
-_*this also applies to any emissions that are zero or negative in the convergence year*
+_*this also applies to any emissions that are zero or negative in the convergence year*_
 
 Equation 2 becomes
 
