@@ -7,7 +7,8 @@ The linear downscaling method is used for LUC and open burning sectors:
 * Grassland Burning
 * Peat Burning
 
-In each time step, the following equation is used to downscaling IAM regional emissions to country-level emissions. 
+In each time step, the following equation is used to downscale IAM regional emissions to country-level emissions. 
+
 ![](http://mathurl.com/y9oky4qf.png)
 
 ## IPAT downscaling method for energy related sectors 
