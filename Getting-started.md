@@ -1,10 +1,10 @@
-The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `./exe/launchpad` folder. 
+The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. 
 
-Make sure to place the IAM emissions data in the input/IAM_emissions/ directory, and the CEDS historical emissions in input/reference_emissions/CEDS_CMIP6_to_2015.
+Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`.
 
-The launchpad script contains environment settings for each downcsaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
+The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
 
-The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run (note that the script's working directory is emissions_downscaling/input/):
+The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run (note that the script's working directory is `emissions_downscaling/input/`):
 
 ```
 Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> <twoGrowthRates> --nosave --no-restore
