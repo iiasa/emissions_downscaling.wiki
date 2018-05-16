@@ -1,19 +1,12 @@
-## Linear downscaling method for land/agriculture related sectors 
+The IPAT downscaling method is used for the following sectors:
+* Energy Sector
+* Industrial Sector
+* Waste
+* Residential Commercial Other
+* Transportation Sector
+* Solvents Production and Application
 
-The linear downscaling method is used for LUC and open burning sectors:
-* Agricultural Waste Burning
-* Agriculture
-* Forest Burning
-* Grassland Burning
-* Peat Burning
-
-In each time step, the following equation is used to downscale IAM regional emissions to country-level emissions. 
-
-![](http://mathurl.com/y9oky4qf.png)
-
-## IPAT downscaling method for energy related sectors 
-
-The IPAT downscaling method is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculates emissions intensity in the base and convergence years using emissions (E) and GDP as follows: 
+Our routine is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculates emissions intensity in the base and convergence years using emissions (E) and GDP as follows: 
 
  (1) ![](http://mathurl.com/y8fb2zzr.png)  
 
