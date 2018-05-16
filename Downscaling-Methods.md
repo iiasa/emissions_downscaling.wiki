@@ -6,7 +6,7 @@ The linear downscaling method is used for land/agriculture related sectors. Thes
 
 The IPAT downscaling method is based on the convergence method proposed by [*van Vuurren et al.(2007)*](https://www.sciencedirect.com/science/article/pii/S0959378006000501). The method first calculates emissions intensity in the base and convergence years using emissions (E) and GDP as follows: 
 
- (1) ![](https://latex.codecogs.com/gif.latex?EI_{t}&space;=&space;E_{t}/GDP_{t})  
+ (1) ![](http://mathurl.com/y8fb2zzr.png)  
 
 See [Convergence Year Extrapolation](https://github.com/iiasa/emissions_downscaling/wiki/Convergence-Year-Extrapolation) for how we calculate E & GDP in the convergence year.
 
@@ -16,15 +16,13 @@ Then, calculate the emissions intensity growth rate. For countries with E>0 in t
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 2.  
-
 [Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-decreasing-emissions) explains when and how we use two growth rates to capture mid-century increases in emissions.
 
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
-[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 3.  
+[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 2 & 3.  
 
 Next we convert preliminary emissions intensities to preliminary emissions:
 
@@ -33,27 +31,15 @@ Next we convert preliminary emissions intensities to preliminary emissions:
 
 At this point in the calculation, we can find the difference between the IAM regional emissions and our preliminary calculated regional emissions: 
 
-(5) ![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;EI_{R,t}GDP_{R,t}&space;-&space;\sum_{C}EI^*_{C,t}GDP_{C,t})
-
-which becomes: 
-
-![](https://latex.codecogs.com/gif.latex?Diff_{R,t}&space;=&space;E_{R,t}&space;-&space;\sum_{C}E^*_{C,t}) 
-
-
+(5) ![](http://mathurl.com/yc95auyx.png)
 
 The share of this difference attributed to each country is given by the following proportion:
 
-(6) ![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{pcC,t}POP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{pcC,t}POP_{C,t}EI^*_{C,t}})
-
-Which becomes:
-
-![](https://latex.codecogs.com/gif.latex?E_{\_shC,t}&space;=&space;\frac{GDP_{C,t}EI^*_{C,t}}{\sum_{CinR}GDP_{C,t}EI^*_{C,t}}) 
-
+(6) ![](http://mathurl.com/ya4xyatd.png)
 
 Finally the country emission level can be calculated as: 
 
-(7) ![](https://latex.codecogs.com/gif.latex?E_{C,t}&space;=&space;E^*_{C,t}&space;&plus;&space;E^*_{C,t}Diff_{R}E_{\_shC,t}) 
-
+(7) ![](http://mathurl.com/y7vkxez9.png)
 
 
 ### Adjustments to Zero Base Year Emissions Intensities
@@ -73,13 +59,14 @@ _*this also applies to any emissions that are zero or negative in the convergenc
 
 Equation 2 becomes
 
-(2a) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;\frac{EI_{R,CY}&space;-&space;EI_{C,BY}}{EI_{C,BY}}&space;*&space;\frac{1}{CY-BY}) 
+(2a) ![](http://mathurl.com/y9bda7mr.png) 
 
 Equation 3 becomes
 
 (3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
 ### Modeling Decreasing Emissions
+_*this applies to any CO2 emissions or emissions that are zero or negative in the convergence year*_
 
 When emissions at the end of the modeling period have fallen below base year emissions, the emissions intensity growth rate is a negative number, if one growth rate is calculated for the entire modeling period. Using a negative growth rate in downscaling emissions would fail  to capture any mid-century increases in emissions. Therefore, calculating and applying emissions intensity growth rates depends on whether emissions reach their peak value before the end of the modeling period. 
 
