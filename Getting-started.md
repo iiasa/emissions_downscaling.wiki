@@ -16,4 +16,4 @@ Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emis
 * module-B/ contains downscaling output. 
 * module-C/ contains gridding output. 
 * The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desired, use `gridding` as the `gridding_flag` value. You can leave this parameter empty or use any other value if you do not wish to produce gridded output. Note that production of gridded output requires more memory and time than downscaling. 
-* 'twoGrowthRates' is a logical that controls whether the routine applies two growth rates to capture [mid-century increases in regional emissions](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions) is applied. 
+* 'twoGrowthRates' is a logical that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions). 
