@@ -7,7 +7,7 @@ The launchpad script contains environment settings for each downcsaling/gridding
 The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run (note that the script's working directory is emissions_downscaling/input/):
 
 ```
-Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> --nosave --no-restore
+Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> <twoGrowthRates> --nosave --no-restore
 ```
 
 * The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  New model names must be added to input/mappings/master_config.csv 
@@ -16,3 +16,4 @@ Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emis
 * module-B/ contains downscaling output. 
 * module-C/ contains gridding output. 
 * The `gridding_flag` controls whether gridding module will be run or not. If gridded future emissions are desired, use `gridding` as the `gridding_flag` value. You can leave this parameter empty or use any other value if you do not wish to produce gridded output. Note that production of gridded output requires more memory and time than downscaling. 
+* <twoGrowthRates> is a logical that controls whether the routine applies two growth rates to capture [mid-century increases in regional emissions](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions) is applied. 
