@@ -16,7 +16,7 @@ Then, calculate the emissions intensity growth rate. For countries with E>0 in t
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-[Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-decreasing-emissions) explains when and how we use two growth rates to capture mid-century increases in emissions.
+[Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-decreasing-emissions) explains when and how we use two growth rates to capture mid-century increases in regional emissions.
 
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
