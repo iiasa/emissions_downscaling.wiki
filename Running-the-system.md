@@ -12,7 +12,7 @@ Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emis
 
 * The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  New model names must be added to input/mappings/master_config.csv 
 * The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure data of the type specified here is actually supplied to the routine. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
-* Specify your desired input file. 
+* Your input `xlsx` file should be held in `input/IAM_emissions/`. See [Input File Format]().
 * `module-B/` contains downscaling output. 
 * `module-C/` contains gridding output. 
 * The `gridding_flag` controls whether gridding module will be run or not. Use `gridding` as the `gridding_flag` value to produce gridded future emissions. Note that production of gridded output requires more memory and time than downscaling. Use any other value if you do not wish to produce gridded output. 
