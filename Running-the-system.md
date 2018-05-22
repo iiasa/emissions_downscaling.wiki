@@ -1,10 +1,26 @@
-The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. 
+# R Package Dependencies
+
+The following R packages are needed for running module-B scripts:
+```
+libs <- c( "ggplot2", "lubridate", "scales", "magrittr", "pbapply", "plyr", "dplyr", "reshape", "stringr", "XML", "readxl", 'zoo', 'tools', 'tidyr', 'digest', 'netcdf4', 'sp', "geosphere" )
+```
+Run this code to see what packages you need to install
+```
+libs.installed <-  lapply(.libPaths(), function(lib) {
+  pkgs <- dir(lib)
+  libs[libs %in% pkgs]
+}) %>% unlist()
+```
+
+# Before running the routine
 
 Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`.
 
-The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
+# Running from the command line
 
-The launchpad script can be opened in R/Rstudio and run line by line for debugging purposes. Or it can be invoked through command line in below format for production run (note that the script's working directory is `emissions_downscaling/input/`):
+The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
+
+You can invoke this script through the command line using the following script (note that the script's working directory is `emissions_downscaling/input/
 
 ```
 Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> <twoGrowthRates> --nosave --no-restore
@@ -17,3 +33,8 @@ Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emis
 * `module-C/` contains gridding output. 
 * The `gridding_flag` controls whether gridding module will be run or not. Use `gridding` as the `gridding_flag` value to produce gridded future emissions. Note that production of gridded output requires more memory and time than downscaling. Use any other value if you do not wish to produce gridded output. 
 * `twoGrowthRates` is a logical (`TRUE` \ `FALSE`) that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions). 
+
+# Running from RStudio
+
+You can also run the launchpad script line-by-line for debugging purposes in RStudio. Make sure to set the `debug` variable to `TRUE` and store the arguments usually provided via command line in the variable `args_from_makefile`. 
+
