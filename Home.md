@@ -4,9 +4,7 @@ These routines take IAM model emissions data in [IAMAC spreadsheet format](https
 * Downscale from native IAM regions to country level
 * Map those country level emissions to a global, spatial grid, and export those into netCDF files in CMIP6 standard format.
 
-User input can specify to run just downscaling, or downscaling & gridding.
-
-See [Running the system](https://github.com/iiasa/emissions_downscaling/wiki/Running-the-system) for a quick guide to getting started. 
+User input can specify to run just downscaling, or downscaling & gridding. See [Running the system](https://github.com/iiasa/emissions_downscaling/wiki/Running-the-system) for a quick guide to getting started. 
 
 # Downscaling Methodology
 
