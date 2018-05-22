@@ -8,5 +8,7 @@ User input can specify to run just downscaling, or downscaling & gridding. See [
 
 # Downscaling Methodology
 In addition to reformatting historical emissions, GDP, and population data, our [downscaling methodology]() depends on [extrapolating]() emissions and GDP beyond 2100. 
+
 # Gridding
+The gridding routine is based off of [CEDS Module G](https://github.com/JGCRI/CEDS/wiki/User_Guide#7-module-g).
 
