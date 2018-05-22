@@ -6,7 +6,7 @@ These routines take IAM model emissions data in [IAMAC spreadsheet format](https
 
 User input can specify to run just downscaling, or downscaling & gridding.
 
-See []() for a quick guide to getting started. 
+See [Running the system](https://github.com/iiasa/emissions_downscaling/wiki/Running-the-system) for a quick guide to getting started. 
 
 # Downscaling Methodology
 
