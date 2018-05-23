@@ -1,4 +1,4 @@
-Your input IAM data file should be saved as an `xlsx` in the directory `input/IAM_emissions/'. It should have the following columns (capitalization doesn't matter):
+Your input IAM data file should be saved as an `xlsx` in the directory `input/IAM_emissions/`. It should have the following columns (capitalization doesn't matter):
 * `Model`
 * `Scenario`
 * `Region`
