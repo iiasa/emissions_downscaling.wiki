@@ -12,5 +12,5 @@ Users should check a number of items before using or distributing netCDF files p
 * Confirm that global totals are equal before and after running the gridding routine. The directory `diagnostic-output/` contains difference files (these files end in `_DIFF`), a sample of which should be checked to assure that the original global totals match the gridded global totals.
 * Visually check emission maps to verify that the sector order, where this is relevant, matches the metadata
 * Visually check a sample of maps for unexpected hot spots or data holes.
-* Check the diagnostic line graphs produced by the system for unexpected discontinuities or other issues.
+* Check the diagnostic line graphs produced by the system for unexpected discontinuities or other issues. These are located in the `diagnostic-output/` directory and cover specific geographic areas.
 * Metadata: Check that the names of the files, creation location, institution name, and version numbers have been set appropriately in the metadata. Tools such as [Panoply](https://www.giss.nasa.gov/tools/panoply/download/) or `ncdump` are helpful.
