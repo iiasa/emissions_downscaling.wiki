@@ -1,11 +1,11 @@
-# Checklist before generating new netCDF files
+## Checklist before generating new netCDF files
 * If a new dataset is being created, then the version number should be incremented. This currently a manual setting inside the file `code/parameters/global_settings.R`.
 * Ensure global `location` variable matches where the system is being run from.
 * Ensure global `voc_speciation` variable is set correctly
 * Unless intentionally debugging, make sure the `debug` flag in `exe/launch/launch_downscale_gridding.R` is set to `FALSE`
 
 
-# Checklist before using netCDF files
+## Checklist before using netCDF files
 
 Users should check a number of items before using or distributing netCDF files produced by this software.
 * Check that the system ran and that new netCDF files were written to the directory `final-output/module-C/`. The creation date can also be found in the metadata's `history` variable.
