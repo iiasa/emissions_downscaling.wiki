@@ -15,6 +15,7 @@ Users should check a number of items before using or distributing netCDF files p
 5. Visually check a sample of maps for unexpected hot spots or data holes.
 6. Check the diagnostic line graphs produced by the system for unexpected discontinuities or other issues. These are located in the `diagnostic-output/` directory and cover specific geographic areas.
 7. Metadata: Check that the names of the files, creation location, institution name, and version numbers have been set appropriately in the metadata. Tools such as [Panoply](https://www.giss.nasa.gov/tools/panoply/download/) or `ncdump` are helpful.
+8. Metadata pt2: As part of checking metadata it is useful, for each file type, to check a complete set of metadata against a previously generated sample that is known to be correct (most useful to do this using a visual text difference application).
 
 **Visual confirmation of shipping emissions using Panoply:**
 
