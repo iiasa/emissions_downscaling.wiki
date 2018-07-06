@@ -36,6 +36,40 @@ NMVOC emissions are split into the following 23 species groups for anthropogenic
 
 It is assumed that isoprene (number 10) and terpenes (number 11) are not emitted in significant quantities by anthropogenic sources, and are not included in the anthropogenic split.
 
+
+### Open Burning Sub-species Groups
+NMVOC emissions are split into the following 25 species groups for open burning emissions:
+
+
+|VOC_id |VOC_name |molecular weight|
+|-------|---------|----------------|
+|VOC01 |C2H6 |30.07 |
+|VOC02 |CH3OH |32.04 |
+|VOC03 |C2H5OH |46.07 |
+|VOC04 |C3H8 |44.1 |
+|VOC05 |C2H2 |26.04 |
+|VOC06 |C2H4 |28.05 |
+|VOC07 |C3H6 |42.08 |
+|VOC08 |C5H8 |68.12 |
+|VOC09 |C10H16 |136.24 |
+|VOC10 |C7H8 |92.14 |
+|VOC11 |C6H6 |78.11 |
+|VOC12 |C8H10 |106.17 |
+|VOC13 |Toluene_lump |12 |
+|VOC14 |Higher_Alkenes|12 |
+|VOC15 |Higher_Alkanes|12 |
+|VOC16 |CH2O |30.03 |
+|VOC17 |C2H4O |44.05 |
+|VOC18 |C3H6O |58.08 |
+|VOC19 |C2H6S |62.07 |
+|VOC20 |HCN |27.02 |
+|VOC21 |HCOOH |47.02 |
+|VOC22 |CH3COOH |60.05 |
+|VOC23 |MEK |72.11 |
+|VOC24 |CH3COCHO |72.06 |
+|VOC25 |HOCH2CHO |60.05 |
+
+
 ### Methods
 The split between these 23 categories was done by extracting from the 0.5 degree gridded RETRO speciation files (retro_nmvoc_ratio.zip) downloaded from the HTAPv2 wiki web site. Sector-specific speciation profiles were extracted for each country and, where necessary, re-normalized to sum to 1. These profiles were applied to each country and sector in the CEDS emissions data. The profiles are held constant over time.
 
