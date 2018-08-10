@@ -1,40 +1,50 @@
-# R Package Dependencies
+`emissions_downscaling` is written entirely in [R](https://www.r-project.org/), and requires an up-to-date version in order to run. The system can be run from the command line using `Rscript` or directly from an IDE such as [RStudio](https://www.rstudio.com/).
 
-The following R packages are needed for running module-B scripts:
+## Prerequisites
+The system requires several additional R packages and a set of IAM emissions data files.
+
+#### R Package Dependencies
+The following R packages are needed for running the system:
 ```
-libs <- c( "ggplot2", "lubridate", "scales", "magrittr", "pbapply", "plyr", "dplyr", "reshape", "stringr", "XML", "readxl", 'zoo', 'tools', 'tidyr', 'digest', 'netcdf4', 'sp', "geosphere" )
+libs <- c( "ggplot2", "lubridate", "plyr", "dplyr", "stringr", "readxl", "zoo", "tidyr", "ncdf4", "sp", "geosphere" )
 ```
-Run this code to see what packages you need to install
+Run this code to install any missing required packages
 ```
-libs.installed <-  lapply(.libPaths(), function(lib) {
-  pkgs <- dir(lib)
-  libs[libs %in% pkgs]
-}) %>% unlist()
+new.packages <- libs[!(libs %in% installed.packages()[,"Package"])]
+if(length(new.packages)) install.packages(new.packages)
 ```
 
-# Before running the routine
-
+#### Data requirements
 Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`.
 
-# Running from the command line
+## Running from the command line
 
 The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
 
-You can invoke this script through the command line using the following script (note that the script's working directory is `emissions_downscaling/input/
-
+You can invoke this script through the command line, provided you supply several required options. (Note that the script requires that your current working directory is either the root directory or the `input/` directory.) In general, your command should follow this format:
 ```
-Rscript launch_downscaling_gridding.R <model_name> <harmonization_type> IAM_emissions/input_file_name.xlsx ../final-output/module-B/ ../final-output/module-C/ <gridding_flag> <twoGrowthRates> --nosave --no-restore
+Rscript exe/launchpad/launch_downscaling_gridding.R <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> --nosave --no-restore
 ```
+For example:
+```
+Rscript exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-DB input/IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx final-output/module-B/ final-output/module-C/ gridding CH4 --nosave --no-restore
+```
+#### Script parameters
 
-* The `model_name` has five valid options: `GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`.  New model names must be added to input/mappings/master_config.csv 
-* The `harmonization_type` has three valid options: `Harmonized`, `Harmonized-DB`, and `Unharmonized`. Note that the user is responsible for making sure the input data is of the type specified here. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization_type.
-* Your input `xlsx` file should be held in `input/IAM_emissions/`. See [Input File Format](https://github.com/iiasa/emissions_downscaling/wiki/Input-File-Format).
-* `module-B/` contains downscaling output. 
-* `module-C/` contains gridding output. 
-* The `gridding_flag` controls whether gridding module will be run or not. Use `gridding` as the `gridding_flag` value to produce gridded future emissions. Note that production of gridded output requires more memory and time than downscaling. Use any other value if you do not wish to produce gridded output. 
+|Parameter|Options|Description|
+|---------|-------|-----------|
+|`model_name`|`GCAM4`, `REMIND-MAGPIE`, `MESSAGE-GLOBIOM`, `IMAGE`, `AIM`|Any new model names must be added to `input/mappings/master_config.csv` |
+|`harmonization_type`|`Harmonized`, `Harmonized-DB`, `Unharmonized`|The user is responsible for making sure the input data is of the type specified here. You will encounter an error in the first processing script of module-B if you indicate the wrong harmonization type.|
+|`input_file`|Path to a valid `.xlsx` file|The input `xlsx` file should be held in `input/IAM_emissions/`. See [Input File Format]|
+|`module-B_output`|Desired path for module-B output|`module-B/` contains downscaling output. Typically this parameter will be `final-output/module-B`|
+|`module-C_output`|Desired path for module-C output|`module-C/` contains gridding output. Typically this parameter will be `final-output/module-C`|
+|`gridding_flag`|`gridding` or `FALSE`|The `gridding_flag` controls whether gridding module will be run or not. Note that production of gridded output requires more memory and time than downscaling. Use any value besides `gridding` if you do not wish to produce gridded output.|
+
+Note:
+The parameter `twoGrowthRates` is no longer supported as a command line argument.
 * `twoGrowthRates` is a logical (`TRUE` \ `FALSE`) that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions). 
 
-# Running from RStudio
+## Running from RStudio
 
-You can also run the launchpad script line-by-line for debugging purposes in RStudio. Make sure to set the `debug` variable to `TRUE` and store the arguments usually provided via command line in the variable `args_from_makefile`. 
+You can also run the launchpad script line-by-line for debugging purposes in RStudio. Make sure to set the `em_gridding_env$debug` variable to `TRUE` (found in `code/parameters/global_settings.R`) and store the arguments usually provided via command line in the variable `args_from_makefile`. 
 
