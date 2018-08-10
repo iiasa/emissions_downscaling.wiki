@@ -23,12 +23,13 @@ The downscaling and gridding module can be run using the launchpad script `launc
 
 You can invoke this script through the command line, provided you supply several required options. (Note that the script requires that your current working directory is either the root directory or the `input/` directory.) In general, your command should follow this format:
 ```
-Rscript exe/launchpad/launch_downscaling_gridding.R <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> --nosave --no-restore
+Rscript exe/launchpad/launch_downscaling_gridding.R --nosave --no-restore --args <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> 
 ```
 For example:
 ```
-Rscript exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-DB input/IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx final-output/module-B/ final-output/module-C/ gridding CH4 --nosave --no-restore
+Rscript exe/launchpad/launch_downscaling_gridding.R --nosave --no-restore --args MESSAGE-GLOBIOM Harmonized-DB input/IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx final-output/module-B/ final-output/module-C/ gridding CH4 
 ```
+_Note: Because the last argument is optional, you must provide the_ `--args` _flag_
 #### Script parameters
 
 |Parameter|Options|Description|
@@ -39,6 +40,7 @@ Rscript exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-D
 |`module-B_output`|Desired path for module-B output|`module-B/` contains downscaling output. Typically this parameter will be `final-output/module-B`|
 |`module-C_output`|Desired path for module-C output|`module-C/` contains gridding output. Typically this parameter will be `final-output/module-C`|
 |`gridding_flag`|`gridding` or `FALSE`|The `gridding_flag` controls whether gridding module will be run or not. Note that production of gridded output requires more memory and time than downscaling. Use any value besides `gridding` if you do not wish to produce gridded output.|
+|`run_species`|**Optional:** An emissions species such as `BC`, `CH4`, `CO2`, `CO`, `NH3`, `NOx`, `OC`, `SO2`, `VOC`|Additionally accepts any [NMVOC ID](https://github.com/iiasa/emissions_downscaling/wiki/NMVOC-Speciation#anthropogenic-sub-species-groups) (for anthropogenic emissions), or any [NMVOC name](https://github.com/iiasa/emissions_downscaling/wiki/NMVOC-Speciation#open-burning-sub-species-groups) (for open burning emissions). Only the selected emissions species will be run.|
 
 Note:
 The parameter `twoGrowthRates` is no longer supported as a command line argument.
