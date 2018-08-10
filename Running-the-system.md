@@ -42,7 +42,7 @@ Rscript exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-D
 
 Note:
 The parameter `twoGrowthRates` is no longer supported as a command line argument.
-* `twoGrowthRates` is a logical (`TRUE` \ `FALSE`) that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/IPAT-Downscaling#modeling-decreasing-emissions). 
+* `twoGrowthRates` is a logical (`TRUE` \ `FALSE`) that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling#ipat-downscaling). 
 
 ## Running from RStudio
 
