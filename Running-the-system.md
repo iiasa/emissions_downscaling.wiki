@@ -23,13 +23,12 @@ The downscaling and gridding module can be run using the launchpad script `launc
 
 You can invoke this script through the command line, provided you supply several required options. (Note that the script requires that your current working directory is either the root directory or the `input/` directory.) In general, your command should follow this format:
 ```
-Rscript exe/launchpad/launch_downscaling_gridding.R --nosave --no-restore --args <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> 
+Rscript --nosave --no-restore exe/launchpad/launch_downscaling_gridding.R <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> 
 ```
-For example:
+All paths should be relative to the `input/` directory. For example:
 ```
-Rscript exe/launchpad/launch_downscaling_gridding.R --nosave --no-restore --args MESSAGE-GLOBIOM Harmonized-DB input/IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx final-output/module-B/ final-output/module-C/ gridding CH4 
+Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-DB IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx ../final-output/module-B/ ../final-output/module-C-tests/ gridding BC
 ```
-_Note: Because the last argument is optional, you must provide the_ `--args` _flag_
 #### Script parameters
 
 |Parameter|Options|Description|
