@@ -26,21 +26,17 @@ Our routine is based on the convergence method proposed by [*van Vuurren et al.(
 
  (1) ![](http://mathurl.com/y8fb2zzr.png)  
 
-See [Convergence Year Extrapolation](https://github.com/iiasa/emissions_downscaling/wiki/Convergence-Year-Extrapolation) for how we calculate E & GDP in the convergence year.
+Note that E & GDP [in the convergence year are extrapolated](https://github.com/iiasa/emissions_downscaling/wiki/Convergence-Year-Extrapolation) from scenario data from 2090 to 2100.
 
-Also see below [Adjustments to Zero Base Year Emissions Intensities](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#adjustments-to-zero-base-year-emissions-intensities).
+Note also that we apply a special case where [emissions intensities are zero in the base year](#adjustments-to-zero-base-year-emissions-intensities).
 
 Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year, we use the following equation:
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-[Modeling Decreasing Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-decreasing-emissions) explains when and how we use two growth rates to capture mid-century increases in regional emissions.
-
 For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
-
-[Modeling CO2 Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods#modeling-co2-emissions) details modifications to equations 2 & 3.  
 
 Next we convert preliminary emissions intensities to preliminary emissions:
 
@@ -59,8 +55,11 @@ Finally the country emission level can be calculated as:
 
 (7) ![](http://mathurl.com/y7vkxez9.png)
 
+[Modeling Decreasing Emissions](#modeling-decreasing-emissions) explains how we use two growth rates to capture the transition from increasing to decreasing regional emission trends.
 
-### Adjustments to Zero Base Year Emissions Intensities
+[Modeling CO2 Emissions](#modeling-co2-emissions) details modifications to equations 2 & 3 in the case of CO2 emissions, which can have negative values.  
+
+### <a name="adjustments-to-zero-base-year-emissions-intensities">Adjustments to Zero Base Year Emissions Intensities</a>
 
 In order to produce non-zero emissions trajectories for countries whose base year emissions are zero, we make adjustments to those countries' calculated Emissions Intensities. Without this adjustment, countries with zero emissions in the base year would have zero-valued downscaled emissions for the entire modeling period (See equations 1 & 2). 
 
@@ -72,7 +71,8 @@ The adjusted values for zero-valued base year emissions intensities come from th
 
 ![](http://mathurl.com/y86nrp73.png)
 
-### Modeling CO2 Emissions 
+### <a name="modeling-co2-emissions">Modeling CO2 Emissions</a>
+
 _*this also applies to any emissions that are zero or negative in the convergence year*_
 
 Equation 2 becomes
@@ -83,7 +83,7 @@ Equation 3 becomes
 
 (3a) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}&space;&plus;&space;EI^*_{C,t-1}&space;*&space;EI_{\_grC}) 
 
-### Modeling Decreasing Emissions
+### <a name="modeling-decreasing-emissions">Modeling Decreasing Emissions</a>
 _*this applies to any CO2 emissions or emissions that are zero or negative in the convergence year*_
 
 When emissions at the end of the modeling period have fallen below base year emissions, the emissions intensity growth rate is a negative number, if one growth rate is calculated for the entire modeling period. Using a negative growth rate in downscaling emissions would fail  to capture any mid-century increases in emissions. Therefore, calculating and applying emissions intensity growth rates depends on whether emissions reach their peak value before the end of the modeling period. 
@@ -102,6 +102,6 @@ The second growth rate applies from the peak year until the end of the modeling 
 
 ![](http://mathurl.com/ycf5ssya.png)
 
-Countries with zero-valued base year emissions that are unaffected by the adjustments outlined in [Adjustments to Zero Base Year Emissions](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling-Methods/_edit#adjustments-to-zero-base-year-emissions-intensities) have a growth rate of zero. 
+Countries with zero-valued base year emissions that are unaffected by the adjustments outlined in [Adjustments to Zero Base Year Emissions](#adjustments-to-zero-base-year-emissions-intensities) have a growth rate of zero. 
 
 Countries in a region whose IAM emissions are a constant non-zero value over the modeling period have their emissions intensity growth rate set to zero in order to maintain the constant emissions output of the IAM. 
