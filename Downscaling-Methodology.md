@@ -1,3 +1,5 @@
+The methodology used to downscale emissions data from native model regions to the country level is described below.
+
 # Linear Downscaling
 
 The linear downscaling is used for LUC and open burning sectors:
