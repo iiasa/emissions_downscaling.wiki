@@ -15,7 +15,9 @@ if(length(new.packages)) install.packages(new.packages)
 ```
 
 #### Data requirements
-Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`.
+Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`. For the gridding to work, you will also need to add mask and proxy files to the appropriate folders.
+
+Gridding masks and sample emissions data can be found [here](https://zenodo.org/record/1476850#.XDjZSc9Kgnc).
 
 ## Running from the command line
 
