@@ -17,7 +17,7 @@ if(length(new.packages)) install.packages(new.packages)
 #### Data requirements
 Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`. For the gridding to work, you will also need to add mask and proxy files to the appropriate folders.
 
-Gridding masks and sample emissions data can be found [here](https://zenodo.org/record/1476850#.XDjZSc9Kgnc).
+Gridding masks and sample emissions data can be found [here](https://zenodo.org/record/2538194#.XDkOlc9Kgnc).
 
 ## Running from the command line
 
@@ -29,7 +29,7 @@ Rscript --nosave --no-restore exe/launchpad/launch_downscaling_gridding.R <model
 ```
 All paths should be relative to the `input/` directory. For example:
 ```
-Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R MESSAGE-GLOBIOM Harmonized-DB IAM_emissions/MESSAGE-GLOBIOM_SSP2-45/output_harmonized.xlsx ../final-output/module-B/ ../final-output/module-C-tests/ gridding BC
+Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM4 Harmonized-DB IAM_emissions/GCAM4_SSP4-34//output_harmonized.xlsx ../final-output/module-B/ ../final-output/module-C/ gridding BC
 ```
 #### Script parameters
 
@@ -46,6 +46,8 @@ Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R MESSA
 Note:
 The parameter `twoGrowthRates` is no longer supported as a command line argument.
 * `twoGrowthRates` is a logical (`TRUE` \ `FALSE`) that controls whether the routine applies two growth rates to capture mid-century increases in regional emissions. Methodology detailed [here](https://github.com/iiasa/emissions_downscaling/wiki/Downscaling#ipat-downscaling). 
+
+Further system settings, for example handling NMVOC speciation, can be set in the `global_settings.R` file.
 
 ## Running from RStudio
 
