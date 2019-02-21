@@ -14,6 +14,8 @@ In each time step, the following equation is used to downscale IAM regional emis
 
 ![](http://mathurl.com/y9oky4qf.png)
 
+Under this method, the proportion of emissions for each country within a native model region remains the same over time. The overall level emissions, therefore, changes over time proportionately to the trend in the harmonized IAM data for that region.
+
 # IPAT Downscaling
 
 The IPAT downscaling method is used for the following sectors:
@@ -32,15 +34,15 @@ Note that E & GDP [in the convergence year are extrapolated](https://github.com/
 
 Note also that we apply a special case where [emissions intensities are zero in the base year](#adjustments-to-zero-base-year-emissions-intensities).
 
-Then, calculate the emissions intensity growth rate. For countries with E>0 in the convergence year, we use the following equation:
+Then, calculate the emissions intensity growth factor. For countries with E>0 in the convergence year, we use the following equation:
 
 (2) ![](https://latex.codecogs.com/gif.latex?EI_{\_grC}&space;=&space;(\frac{EI_{R,CY}}{EI_{C,BY}})^{1/(CY-BY)})
 
-For each time-step, we use the emissions intensity growth rate to calculate the preliminary emissions intensity. For case I, we use the following equation: 
+For each time-step, we use the emissions intensity growth factor to calculate the preliminary emissions intensity (The growth factor is 1 + the annualized growth rate.). For case I, we use the following equation: 
 
 (3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
 
-Next we convert preliminary emissions intensities to preliminary emissions:
+Next we convert preliminary emissions intensities to preliminary emissions by multiplying the previous year's emission intensity by the emission intensity growth factor:
 
 (4) ![](https://latex.codecogs.com/gif.latex?E^*_{C,t}&space;=&space;EI^*_{C,t}GDP_{C,t}) 
 
