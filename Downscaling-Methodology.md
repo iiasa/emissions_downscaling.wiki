@@ -40,7 +40,7 @@ Then, calculate the emissions intensity growth factor. For countries with E>0 in
 
 For each time-step, we use the emissions intensity growth factor to calculate the preliminary emissions intensity (The growth factor is 1 + the annualized growth rate.). For case I, we use the following equation: 
 
-(3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI^*_{C,t-1}EI_{\_grC}) 
+(3) ![](https://latex.codecogs.com/gif.latex?EI^*_{C,t}&space;=&space;EI_{C,t-1}EI_{\_grC}) 
 
 Next we convert preliminary emissions intensities to preliminary emissions by multiplying the previous year's emission intensity by the emission intensity growth factor:
 
