@@ -19,6 +19,9 @@ Make sure to place the IAM emissions data in the `input/IAM_emissions/` director
 
 Gridding masks and sample emissions data can be found [here](https://zenodo.org/record/2538194#.XDkOlc9Kgnc).
 
+#### Memory requirements
+Producing spatial grids for multiple years and sectors requires a significant amount of memory. It is recommended to have at least 32-64 GB of RAM available before running the system.
+
 ## Running from the command line
 
 The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
