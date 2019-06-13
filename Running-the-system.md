@@ -17,7 +17,7 @@ if(length(new.packages)) install.packages(new.packages)
 #### Data requirements
 Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`. For the gridding to work, you will also need to add mask and proxy files to the appropriate folders.
 
-Gridding masks and sample emissions data can be found [here](https://zenodo.org/record/2538194#.XDkOlc9Kgnc).
+The gridding masks and data for the 2015 starting point that are needed to run the system, as well as a sample model input emissions data set can be found on Zenodo [here](https://zenodo.org/record/2538194#.XDkOlc9Kgnc).
 
 #### Memory requirements
 Producing spatial grids for multiple years and sectors requires a significant amount of memory. It is recommended to have at least 32-64 GB of RAM available before running the system.
