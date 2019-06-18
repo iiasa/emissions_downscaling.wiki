@@ -17,7 +17,7 @@ if(length(new.packages)) install.packages(new.packages)
 #### Data requirements
 Make sure to place the IAM emissions data in the `input/IAM_emissions/` directory, and the CEDS historical emissions in `input/reference_emissions/CEDS_CMIP6_to_2015`. For the gridding to work, you will also need to add mask and proxy files to the appropriate folders.
 
-The gridding masks and data for the 2015 starting point that are needed to run the system, as well as a sample model input emissions data set can be found on Zenodo [here](https://zenodo.org/record/2538194#.XDkOlc9Kgnc).
+The gridding masks and data for the 2015 starting point that are needed to run the system, as well as a sample model input emissions data set can be found on Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2538194.svg)](https://doi.org/10.5281/zenodo.2538194)
 
 #### Memory requirements
 Producing spatial grids for multiple years and sectors requires a significant amount of memory. It is recommended to have at least 32-64 GB of RAM available before running the system.
@@ -55,4 +55,3 @@ Further system settings, for example handling NMVOC speciation, can be set in th
 ## Running from RStudio
 
 You can also run the launchpad script line-by-line for debugging purposes in RStudio. Make sure to set the `em_gridding_env$debug` variable to `TRUE` (found in `code/parameters/global_settings.R`) and store the arguments usually provided via command line in the variable `args_from_makefile`. 
-
