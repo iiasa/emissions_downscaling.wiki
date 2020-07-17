@@ -5,9 +5,11 @@ The system requires several additional R packages and a set of IAM emissions dat
 
 #### R Package Dependencies
 The following R packages are needed for running the system:
-```
+
+`
 libs <- c( "ggplot2", "lubridate", "plyr", "dplyr", "stringr", "readxl", "zoo", "tidyr", "ncdf4", "sp", "geosphere" )
-```
+`
+
 Run this code to install any missing required packages
 ```
 new.packages <- libs[!(libs %in% installed.packages()[,"Package"])]
@@ -27,13 +29,17 @@ Producing spatial grids for multiple years and sectors requires a significant am
 The downscaling and gridding module can be run using the launchpad script `launch_downscaling_gridding.R` stored in `emissions_downscaling/exe/launchpad` folder. The launchpad script contains environment settings for each downscaling/gridding run and will source downscaling scripts and gridding scripts in correct order to produce desired outputs. 
 
 You can invoke this script through the command line, provided you supply several required options. (Note that the script requires that your current working directory is either the root directory or the `input/` directory.) In general, your command should follow this format:
-```
+
+`
 Rscript --nosave --no-restore exe/launchpad/launch_downscaling_gridding.R <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> 
-```
+`
+
 All paths should be relative to the `input/` directory. For example:
-```
+
+`
 Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM4 Harmonized-DB IAM_emissions/GCAM4_SSP4-34//output_harmonized.xlsx ../final-output/module-B/ ../final-output/module-C/ gridding BC
-```
+`
+
 #### Script parameters
 
 |Parameter|Options|Description|
