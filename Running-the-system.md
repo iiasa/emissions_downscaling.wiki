@@ -3,6 +3,12 @@
 ## Prerequisites
 The system requires several additional R packages and a set of IAM emissions data files.
 
+These can be installed using the helper script at the top level of the repo (as below). For more details, see subsequent sections.
+
+`
+$ Rscript install_deps.R
+`
+
 #### R Package Dependencies
 The following R packages are needed for running the system:
 
